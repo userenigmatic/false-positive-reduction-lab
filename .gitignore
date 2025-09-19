@@ -1,0 +1,12 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# os
+.DS_Store
+
+# data (raw & outputs can be regenerated)
+data/*.csv
+outputs/*.csv
